@@ -1,0 +1,1 @@
+# synergy-coin-frontend
